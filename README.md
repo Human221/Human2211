@@ -1,136 +1,155 @@
-# Hi, I'm Rustam 👋
+# 👋 Привет! Я Рустам
 
-### AI/ML Engineer • Python Developer • Information Security
+### 🤖 AI/ML Engineer · 🐍 Python Developer · 🔐 Information Security
 
-I build AI-powered systems with a focus on **Python, Machine Learning, LLMs, AI Agents, Backend APIs and Security**.
+Разрабатываю AI-системы на Python и работаю на стыке **Machine Learning, LLM, Backend и Information Security**.
 
-My background combines **Information Security + Applied Informatics**, with hands-on experience in ML/CV, LLM applications, automation and enterprise IT infrastructure.
-
----
-
-## 🧩 What I work with
-
-- 🤖 Machine Learning & Computer Vision
-- 🧠 LLM / Generative AI / RAG
-- 🔌 AI Agents, MCP & Tool Calling
-- 🐍 Python Backend & APIs
-- 📊 Data Science & Data Processing
-- 🔐 Information Security & AI Security
+Мой профиль объединяет **информационную безопасность и прикладную информатику** с практическим опытом в ML/CV, LLM-приложениях, AI-агентах, API и корпоративной IT-инфраструктуре.
 
 ---
 
-## 🛠️ Tech Stack
+## 🧩 Чем занимаюсь
 
-### AI / Machine Learning
+- 🤖 **Machine Learning & Computer Vision**
+- 🧠 **LLM / Generative AI / RAG**
+- 🔌 **AI Agents / MCP / Tool Calling**
+- 🐍 **Python Backend / API**
+- 📊 **Data Science / Data Processing**
+- 🔐 **Information Security**
+- 🛡️ **AI Security / LLM Security**
+
+---
+
+## 🛠️ Технологический стек
+
+### 🤖 AI / Machine Learning
 
 `Python` `PyTorch` `Transformers` `scikit-learn` `XGBoost` `LightGBM` `CatBoost`
 
-### Computer Vision
+### 👁️ Computer Vision
 
 `YOLO` `PaddleOCR` `OpenCV` `COLMAP` `MeshLab`
 
-### LLM / Generative AI
+### 🧠 LLM / Generative AI
 
 `LLM APIs` `RAG` `MCP` `AI Agents` `Tool Calling` `Embeddings` `Vector Search` `LangChain` `LangGraph`
 
-### Backend / APIs
+### ⚙️ Backend / APIs
 
 `Python` `FastAPI` `REST API` `HTTPX` `Pydantic` `AsyncIO` `Java` `Spring Boot`
 
-### Data
+### 📊 Data
 
 `Pandas` `NumPy` `SQL` `PostgreSQL` `Supabase` `dbt`
 
-### Security
+### 🔐 Information Security
 
-`Information Security` `PKI / Cryptography` `СКЗИ` `IAM / Access Control` `Network Security` `Security Monitoring` `Secure API Design`
+`Information Security` `PKI` `Cryptography` `СКЗИ` `IAM / Access Control` `Network Security` `Security Monitoring` `Secure API Design`
 
-### AI Security
+### 🛡️ AI Security
 
-`Prompt Injection` `Jailbreaks` `LLM Security` `RAG Security` `Data Leakage` `Tool / Agent Security` `Model & API Security` `Adversarial ML` `OWASP LLM Top 10`
+`Prompt Injection` `Jailbreaks` `LLM Security` `RAG Security` `Data Leakage` `Agent / Tool Security` `Model & API Security` `Adversarial ML` `OWASP LLM Top 10`
 
-### Infrastructure
+### 🖥️ Infrastructure
 
 `Docker` `Linux` `Git` `GitHub Actions` `Jetson` `Raspberry Pi`
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Избранные проекты
 
 ### 🤖 AI Agent for Vacancy Analysis
 
-LLM-powered AI agent for working with vacancy data through an MCP-based tool layer.
+LLM-агент для работы с данными о вакансиях через MCP-инструменты.
 
 **Python · LLM · MCP · FastMCP · Pydantic · AsyncIO**
 
-→ Search vacancies, calculate statistics, compare positions and orchestrate external tools through an AI agent.
+→ Поиск вакансий, расчёт статистики, сравнение позиций и оркестрация внешних инструментов через AI-агента.
+
+---
 
 ### 🧬 PubMed Knowledge Graph & NLP
 
-NLP pipeline for processing biomedical publications and building a knowledge graph from scientific literature.
+NLP-пайплайн для обработки научных публикаций и построения графа знаний.
 
 **Python · BioBERT · spaCy · NetworkX · pgmpy · NCBI Entrez**
 
-→ Named Entity Recognition → Knowledge Graph → Bayesian Network
+→ NER → Knowledge Graph → Bayesian Network
+
+---
 
 ### 👁️ Computer Vision / Price Tag Detection
 
-Computer Vision system for automatic detection and recognition of price tags.
+Система компьютерного зрения для автоматического обнаружения и распознавания ценников.
 
 **Python · YOLO · PaddleOCR · PyTorch · Raspberry Pi · NVIDIA Jetson**
 
 → Object Detection → OCR → Edge AI
 
+---
+
 ### 📦 Sorting Center Simulation
 
-Simulation and analytical model for designing an automated sorting center.
+Имитационная модель автоматизированного сортировочного центра с аналитикой и визуализацией.
 
 **C++ · Java · Spring Boot · Next.js · Three.js · gRPC · Docker**
 
-→ Discrete-event simulation, system modelling and visualization.
+→ Discrete-Event Simulation → Backend → 3D Visualization
 
 ---
 
-## 🔐 Security × AI
+## 🛡️ Security × AI
 
-My background in Information Security gives me a security-first approach to AI systems.
+Мой опыт в информационной безопасности позволяет смотреть на AI-системы не только с точки зрения функциональности, но и с точки зрения **защищённости данных, API, моделей и AI-агентов**.
 
-I'm particularly interested in:
+Особенно интересны:
 
-- securing LLM applications
-- prompt injection & jailbreak protection
-- RAG security
-- protection against sensitive-data leakage
-- secure AI agents and tool calling
-- API authentication & authorization
-- AI supply-chain security
-- adversarial attacks on ML models
-- OWASP LLM / GenAI security
-
----
-
-## 💼 Experience
-
-**Information Security Engineer**
-
-Working with enterprise IT infrastructure, information security, access management, cryptographic systems, PKI and corporate systems.
-
-This experience complements my development work in **Python, ML and AI systems**.
+- 🔒 безопасность LLM-приложений
+- 🧨 Prompt Injection и Jailbreaks
+- 📚 безопасность RAG-систем
+- 🔐 защита от утечек чувствительных данных
+- 🤖 безопасность AI Agents и Tool Calling
+- 🔑 Authentication / Authorization для AI API
+- 📦 AI Supply Chain Security
+- ⚔️ Adversarial ML
+- 🛡️ OWASP LLM / GenAI Security
 
 ---
 
-## 🎯 Current Focus
+## 💼 Опыт
+
+### 🔐 Information Security Engineer
+
+Работа с корпоративной IT-инфраструктурой и информационной безопасностью: управление доступом, криптографические системы, PKI, корпоративные системы и поддержка IT-инфраструктуры.
+
+Этот опыт дополняет мою разработку на **Python, ML и AI** и позволяет учитывать требования безопасности при проектировании AI-систем.
+
+---
+
+## 🎯 Текущий фокус
 
 ```text
-Python
-   ↓
-Machine Learning
-   ↓
-LLM / Generative AI
-   ↓
-AI Agents / RAG / MCP
-   ↓
-AI Security
+🐍 Python
+      ↓
+🤖 Machine Learning
+      ↓
+🧠 LLM / Generative AI
+      ↓
+🔌 AI Agents / RAG / MCP
+      ↓
+🛡️ AI Security
 ```
 
-Currently deepening my expertise in **LLM systems, RAG, AI Agents, Backend/API development and AI Security**.
+Сейчас углубляюсь в **LLM-системы, RAG, AI Agents, Backend/API и AI Security**.
+
+---
+
+## 📫 Где меня найти
+
+🐙 **GitHub:** [Human221](https://github.com/Human221)
+
+---
+
+<p align="center">
+  <i>Building AI systems with security in mind.</i>
+</p>
